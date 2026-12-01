@@ -134,6 +134,72 @@ pytest tests/test_urban_routes.py
 
 ### Test Results
 
+
+# URBAN ROUTES – AUTOMATED TESTING
+
+## Description
+
+This project involved automating functional tests for the Urban Routes application using Selenium and Python.
+
+Different features of the taxi request process were tested, from route configuration to driver assignment.
+
+## Technologies and Tools Used
+
+- **Python:** Programming language used to develop the tests.
+- **Selenium WebDriver:** Used to automate interactions with the web application.
+- **Pytest:** Used to run and validate automated tests.
+- **Page Object Model (POM):** Design pattern used to organize page locators and interaction methods.
+- **Chrome WebDriver:** Browser used to execute the tests.
+- **PyCharm:** IDE used to write, organize, and run the code.
+
+## Test Scenarios
+
+The following nine scenarios were tested:
+
+1. Configure a route.
+2. Select the Comfort fare.
+3. Add a phone number.
+4. Add a bank card.
+5. Enter a message for the driver.
+6. Request a blanket and tissues.
+7. Request two ice creams.
+8. Verify the taxi search process.
+9. Verify driver assignment.
+
+## Code Structure and Functionality
+
+The project uses the Page Object Model (POM) design pattern to separate web page elements from test cases.
+
+- **Classes:** `UrbanRoutesPage` contains the page locators and interaction methods, while `TestUrbanRoutes` contains the automated test cases.
+- **def:** Defines a function or method that performs a specific task.
+- **get:** Methods beginning with `get_` locate or retrieve page elements or information.
+- **set:** Methods beginning with `set_` enter data into fields, such as addresses, phone numbers, or messages.
+- **click:** Methods beginning with `click_` interact with buttons and other page elements.
+- **Assert:** Statements used to verify that the actual result matches the expected result.
+
+The methods in the `UrbanRoutesPage` class are called from `TestUrbanRoutes` to execute and validate each test scenario.
+
+## How to Run the Tests
+
+1. Open the project in PyCharm.
+2. Activate the project's virtual environment.
+3. Install the required dependencies if they are not already installed.
+4. Open the terminal in the project's root directory.
+5. Run all tests using the following command:
+
+```bash
+pytest
+```
+
+To run tests from a specific file:
+
+```bash
+pytest tests/test_urban_routes.py
+```
+
+## Test Results
+
+All nine automated tests were executed successfully, with a result of **9 passed**.
 All nine automated tests were executed successfully.
 
 **Result: 9 passed.**

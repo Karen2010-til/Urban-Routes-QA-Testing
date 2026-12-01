@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Entornos virtuales y variables de entorno
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
